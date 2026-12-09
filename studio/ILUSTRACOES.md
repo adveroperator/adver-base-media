@@ -2,6 +2,10 @@
 
 Use o nome sem extensão no campo `ill` da lâmina. Uma ilustração por lâmina, no máximo.
 
+**Só em post da Funcionária Virtual** (têm texto do produto desenhado, como R$ 67 ou "Dona avisada"): g86, g88, g90, g96, g97. Em qualquer outro post, não use.
+
+**Cuidado, têm texto de salão desenhado** (Volume russo, Manicure): g92, g94. Só quando o post é sobre agenda de salão.
+
 ## A-maos
 - a01-mao-segurando-celular
 - a02-polegar-digitando

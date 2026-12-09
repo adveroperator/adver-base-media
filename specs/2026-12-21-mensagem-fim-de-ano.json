@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-21-mensagem-fim-de-ano",
+  "eyebrow": "WhatsApp que vende, fim de ano",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A mensagem de fim de ano que o cliente lê até o fim.",
+      "sub": "Curta, com o nome dele e sem lista de transmissão genérica.",
+      "ill": "a07-duas-maos-celular"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Use o nome.",
+      "body": "Oi, Ana. Já muda tudo. Mensagem com nome não parece corrente.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Lembre de algo da pessoa.",
+      "body": "O bolo do aniversário, o corte de junho. Mostra que você **se lembra**.",
+      "ill": "b24-confeiteira-bolo-do-forno"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Diga o horário de festas.",
+      "body": "Quando você fecha e quando volta. É útil, não é propaganda.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Sem imagem pesada, sem desconto empurrado. Um obrigado **sincero** vale mais."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e manda para os clientes de sempre.",
+      "body": "Dez mensagens bem feitas valem mais que cem iguais.",
+      "button": "Salvar",
+      "ill": "a14-aperto-de-maos"
+    }
+  ]
+}

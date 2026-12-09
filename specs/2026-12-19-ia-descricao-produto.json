@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-19-ia-descricao-produto",
+  "eyebrow": "IA que trabalha por você, descrição",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Peça à IA três versões da descrição do seu produto.",
+      "sub": "Você escolhe a melhor em um minuto, em vez de travar na folha em branco.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Conte o básico.",
+      "body": "O que é, para quem é, o tamanho, o preço e o que deixa ele diferente.",
+      "ill": "d54-caderninho-baguncado"
+    },
+    {
+      "type": "text",
+      "body": "Peça assim: “Escreva três descrições curtas deste produto para o Instagram. Uma **simples**, uma **com humor** e uma **para presente**.”"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Ajuste com a sua voz.",
+      "body": "Troque palavras que você nunca diria. O cliente conhece o seu jeito.",
+      "ill": "b18-dona-bracos-cruzados"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Confira o que ela inventou.",
+      "body": "A IA às vezes acrescenta coisa que não existe. Preço e medida, só os seus.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e testa com um produto hoje.",
+      "body": "Funciona no ChatGPT, no Gemini ou em qualquer outra IA.",
+      "button": "Salvar",
+      "ill": "a03-joinha"
+    }
+  ]
+}

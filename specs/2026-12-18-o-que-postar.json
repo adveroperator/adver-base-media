@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-18-o-que-postar",
+  "eyebrow": "Instagram que vira cliente, ideias",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Quatro posts que saem do seu próprio balcão.",
+      "sub": "Para o dia em que você abre o Instagram e não sabe o que postar.",
+      "ill": "b16-dona-atendendo-cliente"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "O bastidor.",
+      "body": "Como você prepara, monta ou separa um pedido. Gente gosta de ver **a mão trabalhando**.",
+      "ill": "b27-empilhando-caixas-de-pedido"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "O antes e depois.",
+      "body": "O resultado conta a história sozinho. Peça autorização ao cliente.",
+      "ill": "c33-cabeleireira-lavatorio"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "A pergunta de sempre.",
+      "body": "Aquela que todo cliente faz. Responda num post e mande o link quando perguntarem.",
+      "ill": "d52-mesma-pergunta-repetida"
+    },
+    {
+      "type": "item",
+      "num": "04",
+      "title": "O cliente contente.",
+      "body": "Um elogio que chegou no WhatsApp, com autorização e sem o número.",
+      "ill": "b29-dona-comemorando-agenda-cheia"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem vive sem ideia.",
+      "body": "Todo negócio tem esses quatro.",
+      "button": "Compartilhar",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

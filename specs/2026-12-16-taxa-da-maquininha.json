@@ -1,0 +1,44 @@
+{
+  "slug": "2026-12-16-taxa-da-maquininha",
+  "eyebrow": "Conta que fecha, maquininha",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A maquininha fica com um pedaço do seu preço.",
+      "sub": "Se a taxa não está na conta, ela sai do seu lucro.",
+      "ill": "d54-caderninho-baguncado"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Ache a sua taxa.",
+      "body": "Débito, crédito à vista e parcelado têm taxas diferentes. Está no app da maquininha.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Faça a conta ao contrário.",
+      "body": "Divida o preço que você quer receber por **1 menos a taxa**.",
+      "ill": "a13-mao-contando-1-2-3"
+    },
+    {
+      "type": "text",
+      "body": "Exemplo com taxa de 5%: para receber R$ 100, cobre R$ 100 dividido por 0,95. Dá **R$ 105,26**."
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Mostre o preço do Pix.",
+      "body": "Quem paga no Pix paga o valor cheio sem taxa. Muita gente prefere.",
+      "ill": "a06-mao-tocando-botao"
+    },
+    {
+      "type": "cta",
+      "title": "A calculadora faz essa conta para você.",
+      "body": "Com material, margem e taxa.",
+      "button": "Link na bio",
+      "ill": "a05-mao-apontando-direita"
+    }
+  ]
+}

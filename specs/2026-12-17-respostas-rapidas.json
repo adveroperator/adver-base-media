@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-17-respostas-rapidas",
+  "eyebrow": "WhatsApp que vende, atalhos",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Três mensagens que você digita uma vez e nunca mais.",
+      "sub": "O WhatsApp Business guarda respostas prontas. Você chama com uma barra.",
+      "ill": "d52-mesma-pergunta-repetida"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "/oi",
+      "body": "Saudação com o que você vende e o horário de atendimento.",
+      "ill": "a04-mao-acenando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "/valores",
+      "body": "Os preços mais pedidos e **como pagar**.",
+      "ill": "g93-comanda-de-pedido"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "/onde",
+      "body": "Endereço, ponto de referência e o link do mapa.",
+      "ill": "b25-comerciante-abrindo-a-porta"
+    },
+    {
+      "type": "item",
+      "title": "Onde criar.",
+      "body": "Ferramentas comerciais, Respostas rápidas. Escreva a mensagem e escolha o atalho.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e cria as três hoje à noite.",
+      "body": "Amanhã você responde em segundos.",
+      "button": "Salvar",
+      "ill": "a03-joinha"
+    }
+  ]
+}

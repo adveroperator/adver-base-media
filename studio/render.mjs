@@ -46,7 +46,7 @@ h2{font-weight:500;font-size:84px;line-height:1.04;letter-spacing:-.03em}
 .sub{font-size:40px;line-height:1.3;color:#4A4943;margin-top:36px;max-width:800px}
 .ink .sub{color:#B9B5AA}
 .big{font-weight:500;font-size:64px;line-height:1.12;letter-spacing:-.02em}
-mark{background:none;color:inherit;box-shadow:inset 0 -14px 0 #FFC53D}
+mark{background:none;color:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:inset 0 -14px 0 #FFC53D}
 .ink mark{box-shadow:inset 0 -10px 0 #FFC53D;color:inherit}
 .swipe{position:absolute;left:80px;bottom:360px;font-family:Mono;font-size:24px;letter-spacing:.2em;text-transform:uppercase}
 .ill{position:absolute;right:60px;bottom:170px;max-width:520px;max-height:560px;object-fit:contain}

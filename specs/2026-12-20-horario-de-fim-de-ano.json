@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-20-horario-de-fim-de-ano",
+  "eyebrow": "Ser achado, fim de ano",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Atualize o horário de fim de ano no Google antes do Natal.",
+      "sub": "Cliente que dá com a porta fechada não volta tão cedo.",
+      "ill": "e65-relogios"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra o seu Perfil de Empresa.",
+      "body": "Pesquise o nome do seu negócio no Google logado na sua conta.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Vá em Horário especial.",
+      "body": "Fica em Editar perfil, Horário. É diferente do horário normal.",
+      "ill": "f82-tile-ampulheta-tempo"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Marque 24, 25, 31 e 1º.",
+      "body": "Fechado ou horário reduzido. O horário normal **continua igual** nos outros dias.",
+      "ill": "f80-tile-grade-horario-marcado"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem ainda não fez.",
+      "body": "Leva dois minutos.",
+      "button": "Compartilhar",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}
