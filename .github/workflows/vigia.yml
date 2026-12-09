@@ -1,0 +1,37 @@
+name: Medidor e Vigia
+# Todo dia: grava seguidores (metrics/daily.csv) e abre alerta se há post atrasado ou a fila está acabando.
+on:
+  schedule:
+    - cron: "17 11 * * *"   # 08:17 de Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: team-commit
+  cancel-in-progress: false
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Medir e vigiar
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/team.py watchdog
+      - name: Gravar os números
+        run: |
+          git config user.name "adver.base time"
+          git config user.email "actions@users.noreply.github.com"
+          git add metrics
+          git diff --cached --quiet || (git commit -m "Medidor: números do dia" && git pull --rebase && git push)
+      - name: Avisar se o próprio Vigia quebrou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --label falha --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --title "FALHA: Medidor e Vigia quebrou" \
+            --body "O Medidor e Vigia parou com erro antes de terminar. Veja: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
