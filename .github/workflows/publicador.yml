@@ -1,0 +1,37 @@
+name: Publicador
+# Sobe no Instagram e no Facebook os posts da pasta queue/ cujo horário já passou.
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # a cada 30 minutos
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: team-commit
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publicar posts vencidos
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/team.py publish
+      - name: Gravar o resultado na fila
+        run: |
+          git config user.name "adver.base time"
+          git config user.email "actions@users.noreply.github.com"
+          git add queue
+          git diff --cached --quiet || (git commit -m "Publicador: atualiza a fila" && git pull --rebase && git push)
+      - name: Avisar se o próprio Publicador quebrou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --repo "$GITHUB_REPOSITORY" --label falha --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --title "FALHA: Publicador quebrou" \
+            --body "O Publicador parou com erro antes de terminar. Veja: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
