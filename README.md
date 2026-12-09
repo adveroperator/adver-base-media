@@ -6,6 +6,8 @@ Imagens públicas dos posts do @adver.base e o time que publica sozinho no Insta
 
 | Membro | Quando | O que faz | Se falhar |
 |---|---|---|---|
+| **Estrategista + Produtor** (tarefa agendada do Claude, brief em `PRODUTOR.md`) | toda quinta | Escolhe 7 temas, escreve, monta as artes com `studio/render.mjs` (ilustrações e fontes da base) e abre um PR com o rótulo `produtor`. Um subagente revisor confere tudo antes. | Abre issue "FALHA: Produtor". Se nem isso acontecer, o Vigia avisa que a fila está acabando. |
+| **Revisor** (`.github/workflows/revisor.yml`) | em todo PR | Confere regras de marca, imagens e horários. Se o PR é do Produtor e passou, faz o merge e os posts entram na fila. O Publicador confere de novo antes de cada post. | Issue "FALHA: Revisor reprovou". |
 | **Publicador** (`.github/workflows/publicador.yml`) | a cada 30 min | Sobe no Instagram e na página do Facebook o post da `queue/` cujo horário passou. Um por vez. Confere antes se já está no ar, para nunca duplicar. | Abre issue "FALHA: Publicador — título do post". Tenta 3 vezes e para. |
 | **Medidor** (`.github/workflows/vigia.yml`) | todo dia 08:17 de Brasília | Grava seguidores e posts em `metrics/daily.csv`. | Issue "FALHA: Medidor". |
 | **Vigia** (mesmo workflow) | todo dia 08:17 | Avisa se um post passou 3 horas do horário sem subir, ou se a fila tem menos de 3 posts. | Issue "FALHA: Vigia — ...". |

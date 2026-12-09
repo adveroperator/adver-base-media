@@ -1,0 +1,36 @@
+name: Revisor
+# Confere todo post novo (regras de marca, imagens, horários). Se o PR veio do Produtor (rótulo "produtor")
+# e passou, faz o merge sozinho para os posts entrarem na fila. Se reprovar, abre issue de falha.
+on:
+  pull_request:
+    types: [opened, synchronize, labeled, reopened]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir a fila
+        run: python3 scripts/team.py review | tee review.txt; exit ${PIPESTATUS[0]}
+      - name: Merge automático do Produtor
+        if: success() && contains(github.event.pull_request.labels.*.name, 'produtor')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/${{ github.event.pull_request.number }}/merge" -f merge_method=squash
+      - name: Avisar que o Revisor reprovou
+        if: failure() && contains(github.event.pull_request.labels.*.name, 'produtor')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.html_url }}
+        run: |
+          {
+            echo "O Revisor reprovou os posts da semana e eles não entraram na fila."
+            echo; echo "PR: $PR"; echo; echo '```'; cat review.txt 2>/dev/null; echo '```'
+            echo; echo "Execução: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          } > body.md
+          gh issue create --repo "$GITHUB_REPOSITORY" --label falha --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --title "FALHA: Revisor reprovou os posts da semana" --body-file body.md

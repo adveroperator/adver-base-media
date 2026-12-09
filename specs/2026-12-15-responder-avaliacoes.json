@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-15-responder-avaliacoes",
+  "eyebrow": "Ser achado, avaliações",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Responda toda avaliação do Google. Até a ruim.",
+      "sub": "Quem vai escolher você lê a nota e lê a sua resposta.",
+      "ill": "b19-dona-sentada-no-balcao"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "A boa: agradeça pelo nome.",
+      "body": "Cite o que a pessoa elogiou. **Duas linhas bastam.**",
+      "ill": "a03-joinha"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "A morna: pergunte o que faltou.",
+      "body": "Quem deu três estrelas ainda pode voltar. Mostre que você quer saber.",
+      "ill": "b26-duas-pessoas-conversando"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "A ruim: responda no dia seguinte.",
+      "body": "Sem discutir. Peça desculpa pelo que deu errado e chame para resolver no WhatsApp.",
+      "ill": "a11-mao-xicara-cafe"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "A resposta não é para quem reclamou. É para **os próximos cem** que vão ler."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e responde as que estão paradas.",
+      "body": "Comece pelas mais antigas.",
+      "button": "Salvar",
+      "ill": "a07-duas-maos-celular"
+    }
+  ]
+}
