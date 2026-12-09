@@ -2,6 +2,7 @@
 """Time de agentes da adver.base: os membros que rodam sozinhos no GitHub Actions.
 
     python scripts/team.py publish    # Publicador: sobe no Instagram e no Facebook os posts da fila que já venceram
+    python scripts/team.py review     # Revisor: confere a fila (regras de marca, imagens, horários)
     python scripts/team.py watchdog   # Medidor + Vigia: grava os números do dia e abre alerta se algo parou
 
 Toda falha vira uma issue no repositório, atribuída ao Ignácio, com o rótulo "falha".
@@ -209,6 +210,16 @@ def cmd_publish():
     for item in due[:1]:  # no máximo um post por execução: nunca despejar a fila de uma vez
         title = f"FALHA: Publicador — {item['title']}"
         text = caption(item)
+        spec_path = ROOT / "specs" / (Path(item["images"]).name + ".json")
+        probs = check_item(item, json.loads(spec_path.read_text()) if spec_path.exists() else None)
+        if probs:
+            item["status"] = "failed"
+            item["last_error"] = "Revisor reprovou: " + "; ".join(probs)
+            save(item)
+            alert(title, f"O Revisor barrou o post **{item['title']}** antes de publicar:\n\n"
+                  + "\n".join(f"- {x}" for x in probs)
+                  + f"\n\nCorrija `queue/{item['_file'].name}` e volte o `status` para `queued`.")
+            continue
         try:
             if not item.get("instagram"):
                 item["instagram"], dup = publish_instagram(item, text)
@@ -239,6 +250,92 @@ def cmd_publish():
                 + f"\n\nArquivo: `queue/{item['_file'].name}`"
             ))
     return 0  # a falha já virou issue; o workflow fica verde para não duplicar o aviso
+
+
+# ---------- Revisor (portão automático) ----------
+
+BANNED = ["agência", "inovador", "transformar", "transforme", "soluções", "presença digital", "personalizado",
+          "chatbot", "robô", "andar de baixo", "andar de cima", "preço na cara", "fique rico", "ganhe dinheiro",
+          "renda extra garantida"]
+import re
+EMOJI = re.compile("[\U0001F300-\U0001FAFF☀-➿]")
+
+
+def check_item(item, spec=None):
+    """Regras que não dependem de gosto. Devolve a lista de problemas (vazia = aprovado)."""
+    p = []
+    text = item.get("caption", "")
+    tags = item.get("hashtags", "").split()
+    if not text.strip():
+        p.append("legenda vazia")
+    if len(caption(item)) > 2200:
+        p.append("legenda passa de 2200 caracteres")
+    if not 3 <= len(tags) <= 5 or not all(t.startswith("#") for t in tags):
+        p.append("hashtags: use de 3 a 5, todas começando com #")
+    if not 2 <= item.get("count", 0) <= 10:
+        p.append("carrossel precisa de 2 a 10 lâminas")
+    try:
+        at = parse_ts(item["publish_at"]).astimezone(BRT)
+        if not ((at.hour, at.minute) >= (6, 30) and (at.hour, at.minute) <= (23, 0)):
+            p.append("horário fora da janela 06:30 a 23:00 de Brasília")
+    except Exception:
+        p.append("publish_at inválido (use ISO em UTC, ex. 2026-12-15T13:30:00Z)")
+    texts = [item.get("title", ""), text]
+    if spec:
+        for s in spec.get("slides", []):
+            texts += [s.get("title", ""), s.get("sub", ""), s.get("body", ""), s.get("button", "")]
+        if any("?" in (s.get("title") or "") for s in spec.get("slides", [])):
+            p.append("interrogação em título de lâmina")
+    blob = "\n".join(t for t in texts if t)
+    low = blob.lower()
+    for w in BANNED:
+        if w in low:
+            p.append(f'palavra proibida: "{w}"')
+    if "!" in blob:
+        p.append("ponto de exclamação")
+    if "—" in blob or "–" in blob:
+        p.append("travessão")
+    if "·" in blob:
+        p.append("ponto médio como separador")
+    if EMOJI.search(blob):
+        p.append("emoji no texto")
+    folder = ROOT / item.get("images", "")
+    slug = folder.name
+    for i in range(1, item.get("count", 0) + 1):
+        f = folder / f"{slug}-{i:02d}.jpg"
+        if not f.exists():
+            p.append(f"falta a imagem {f.relative_to(ROOT)}")
+        else:
+            with open(f, "rb") as fh:
+                head = fh.read(2)
+            if head != b"\xff\xd8":
+                p.append(f"{f.name} não é JPG")
+    return p
+
+
+def cmd_review():
+    """Confere toda a fila ainda não publicada. Sai com erro se algo reprovar (usado pelo Produtor antes do push)."""
+    items = [i for i in load_queue() if i.get("status", "queued") == "queued"]
+    bad = 0
+    days = {}
+    for i in items:
+        spec_path = ROOT / "specs" / (Path(i["images"]).name + ".json")
+        spec = json.loads(spec_path.read_text()) if spec_path.exists() else None
+        probs = check_item(i, spec)
+        try:
+            d = parse_ts(i["publish_at"]).astimezone(BRT)
+            if d.date() in days:
+                probs.append(f"dois posts no mesmo dia ({d.date()}) com {days[d.date()]}")
+            days[d.date()] = i["_file"].name
+        except Exception:
+            pass
+        print(("REPROVADO " if probs else "ok ") + i["_file"].name + "".join("\n   - " + x for x in probs))
+        bad += bool(probs)
+    times = [parse_ts(i["publish_at"]).astimezone(BRT).strftime("%H:%M") for i in items]
+    if len(times) != len(set(times)):
+        print("REPROVADO: dois posts no mesmo horário; cada dia tem que ter um horário diferente")
+        bad += 1
+    return 1 if bad else 0
 
 
 # ---------- Medidor + Vigia ----------
@@ -290,4 +387,4 @@ def cmd_watchdog():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    sys.exit({"publish": cmd_publish, "watchdog": cmd_watchdog}.get(cmd, lambda: print(__doc__) or 2)())
+    sys.exit({"publish": cmd_publish, "watchdog": cmd_watchdog, "review": cmd_review}.get(cmd, lambda: print(__doc__) or 2)())
