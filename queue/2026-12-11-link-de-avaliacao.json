@@ -7,6 +7,6 @@
   "hashtags": "#avaliacoesgoogle #googlemeunegocio #pequenosnegocios #mei #marketingdigital",
   "notion": "https://app.notion.com/p/40dfe23c7d2a811893c8eeb01018d664",
   "status": "queued",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
