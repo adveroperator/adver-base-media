@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-25-direct-proximo-passo",
+  "eyebrow": "Instagram que vira cliente, direct",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Termine o direct com um próximo passo.",
+      "sub": "Resposta sem próximo passo deixa o cliente parado.",
+      "ill": "b26-duas-pessoas-conversando"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Responda o que perguntaram.",
+      "body": "Preço, prazo ou horário. Direto, na primeira frase.",
+      "ill": "b17-dona-deitada-celular-mesinha"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Ofereça uma escolha fácil.",
+      "body": "Quinta às 10h ou sexta às 15h. **Duas opções** deixam fácil de escolher.",
+      "ill": "f80-tile-grade-horario-marcado"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Diga o que vem depois.",
+      "body": "Para reservar, é só mandar o nome. Para pedir, chama no WhatsApp.",
+      "ill": "a05-mao-apontando-direita"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e usa na próxima resposta.",
+      "body": "Manda para quem atende pelo direct.",
+      "button": "Salva o post",
+      "ill": "a04-mao-acenando"
+    }
+  ]
+}
