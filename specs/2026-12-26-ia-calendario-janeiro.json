@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-26-ia-calendario-janeiro",
+  "eyebrow": "IA que trabalha por você, janeiro",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Peça à IA as ideias de posts de janeiro.",
+      "sub": "Você dá o contexto. Ela devolve as ideias.",
+      "ill": "d57-agenda-cheia-semana"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Conte quem você é.",
+      "body": "Escreva: tenho uma padaria no bairro, vendo pão, bolo e café. **Meu cliente é** quem passa de manhã.",
+      "ill": "f75-tile-balao-conversa"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Peça o formato.",
+      "body": "Peça 12 ideias de post para janeiro, três por semana, cada uma com título e foto sugerida.",
+      "ill": "c40-padaria"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Corte o que não é você.",
+      "body": "Fique com as que você faria de verdade. As outras, apague sem dó.",
+      "ill": "b18-dona-bracos-cruzados"
+    },
+    {
+      "type": "item",
+      "num": "04",
+      "title": "Marque na agenda.",
+      "body": "Dia e hora de cada post. Ideia sem data não sai do papel.",
+      "ill": "b29-dona-comemorando-agenda-cheia"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e faz antes de 1º de janeiro.",
+      "body": "Janeiro começa com o mês planejado.",
+      "button": "Salva o post",
+      "ill": "b23-dona-na-rede"
+    }
+  ]
+}

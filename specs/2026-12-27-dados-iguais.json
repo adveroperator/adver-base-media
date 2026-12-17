@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-27-dados-iguais",
+  "eyebrow": "Ser achado, seus dados",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Seu telefone tem que ser igual em todo lugar.",
+      "sub": "Google, Instagram e WhatsApp contando a mesma história.",
+      "ill": "g100-celular-inclinado-com-sombra"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra os três.",
+      "body": "Seu perfil no Google, a bio do Instagram e o perfil do WhatsApp Business.",
+      "ill": "d58-celular-quieto-dona-trabalhando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Compare quatro coisas.",
+      "body": "Nome, telefone, endereço e horário. Tem que estar **igual nos três**.",
+      "ill": "f73-tile-quatro-circulos"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Arrume o que está velho.",
+      "body": "Número antigo e horário errado fazem o cliente desistir antes de chegar.",
+      "ill": "b20-cliente-ponto-de-onibus-23h"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem mudou de número este ano.",
+      "body": "Confere e arruma hoje.",
+      "button": "Manda para um amigo",
+      "ill": "a14-aperto-de-maos"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-24-fechar-o-mes",
+  "eyebrow": "Conta que fecha, fechamento",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Três números dizem se dezembro valeu a pena.",
+      "sub": "Pegue o caderno ou o extrato.",
+      "ill": "d54-caderninho-baguncado"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Quanto entrou.",
+      "body": "Some tudo o que os clientes pagaram no mês: Pix, cartão e dinheiro.",
+      "ill": "c47-mercadinho"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Quanto saiu.",
+      "body": "Material, aluguel, taxas, entrega. Inclua **o que você tirou para você**.",
+      "ill": "b27-empilhando-caixas-de-pedido"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Quanto sobrou.",
+      "body": "Entrou menos o que saiu. Esse número diz se o mês foi bom.",
+      "ill": "b19-dona-sentada-no-balcao"
+    },
+    {
+      "type": "item",
+      "num": "04",
+      "title": "Anote e compare.",
+      "body": "Guarde os três números. Em janeiro você compara e sabe se cresceu.",
+      "ill": "d59-resumo-do-dia-de-manha"
+    },
+    {
+      "type": "cta",
+      "title": "Salva para fechar o mês.",
+      "body": "Faz quando puder, no seu ritmo.",
+      "button": "Salva o post",
+      "ill": "a11-mao-xicara-cafe"
+    }
+  ]
+}

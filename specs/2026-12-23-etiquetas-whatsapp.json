@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-23-etiquetas-whatsapp",
+  "eyebrow": "WhatsApp que vende, etiquetas",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Etiquete cada conversa e pare de esquecer pedido.",
+      "sub": "O WhatsApp Business já vem com etiquetas. Pouca gente usa.",
+      "ill": "d51-celular-47-nao-lidas"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Ache as etiquetas.",
+      "body": "No WhatsApp Business, segure a conversa e toque no **ícone de etiqueta**.",
+      "ill": "a07-duas-maos-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Use quatro e pronto.",
+      "body": "Novo cliente, pedido feito, falta pagar, pago. Mais que isso vira bagunça.",
+      "ill": "f71-tile-pilulas-pedidos"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Fim do dia: abra a etiqueta **falta pagar** e mande um lembrete gentil para cada um."
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Troque a etiqueta na hora.",
+      "body": "Pagou, mudou para pago. Assim a lista mostra só o que falta.",
+      "ill": "a06-mao-tocando-botao"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem vende pelo WhatsApp.",
+      "body": "Um ajuste simples, menos pedido esquecido.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "2026-12-28-avisar-reajuste",
+  "eyebrow": "Conta que fecha, reajuste",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Vai reajustar em janeiro. Avise antes.",
+      "sub": "Aviso com antecedência evita susto no balcão.",
+      "ill": "b25-comerciante-abrindo-a-porta"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Refaça a conta.",
+      "body": "Material e custo subiram? Some tudo de novo e veja **quanto precisa cobrar**.",
+      "ill": "b22-dona-correndo-com-peso"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Escolha a data.",
+      "body": "Uma data só, com pelo menos uma semana de aviso. Antes dela, vale o preço velho.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Mande uma mensagem curta.",
+      "body": "A partir de 10 de janeiro, os preços mudam. Até lá, vale o preço atual.",
+      "ill": "a09-mao-de-luva-celular-vibrando"
+    },
+    {
+      "type": "item",
+      "num": "04",
+      "title": "Não peça desculpas.",
+      "body": "Agradeça a confiança e siga. Preço justo não precisa de justificativa longa.",
+      "ill": "b16-dona-atendendo-cliente"
+    },
+    {
+      "type": "cta",
+      "title": "A calculadora de preço está no link da bio.",
+      "body": "Grátis. Material, margem e taxa.",
+      "button": "Link na bio",
+      "ill": "a13-mao-contando-1-2-3"
+    }
+  ]
+}
