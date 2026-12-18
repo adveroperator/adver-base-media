@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "Se a taxa da maquininha não está no preço, ela sai do seu lucro. Ache a sua taxa no app, uma para cada forma de pagamento. Depois faça a conta ao contrário: divida o que você quer receber por 1 menos a taxa. Com 5%, para receber R$ 100 você cobra R$ 105,26. A calculadora grátis faz essa conta com material e margem. A ferramenta está no link da bio.",
   "hashtags": "#precificacao #maquininha #mei #pequenosnegocios #financas",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
