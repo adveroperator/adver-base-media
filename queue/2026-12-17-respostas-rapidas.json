@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "Se você digita a mesma resposta dez vezes por dia, o WhatsApp Business faz isso por você. Em Ferramentas comerciais, Respostas rápidas, você escreve a mensagem uma vez e chama com uma barra: /oi, /valores, /onde. Salva e cria as três hoje à noite. Amanhã você responde em segundos.",
   "hashtags": "#whatsappbusiness #atendimento #pequenosnegocios #mei #vendas",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
