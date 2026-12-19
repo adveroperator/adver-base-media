@@ -6,6 +6,6 @@
   "caption": "Não precisa inventar conteúdo. Quatro posts saem do seu próprio balcão: o bastidor do trabalho, o antes e depois, a pergunta que todo cliente faz e o elogio que chegou no WhatsApp. Antes e depois e elogio, só com autorização do cliente. Manda para aquele amigo que vive sem ideia do que postar.",
   "hashtags": "#instagramparanegocios #ideiasdepost #pequenosnegocios #mei #empreendedorismo",
   "status": "queued",
-  "attempts": 1,
+  "attempts": 2,
   "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
