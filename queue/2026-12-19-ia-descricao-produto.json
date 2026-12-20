@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "Travou na descrição do produto? Conte para a IA o que é, para quem é, o tamanho, o preço e o que deixa ele diferente. Peça três versões: uma simples, uma com humor e uma para presente. Depois ajuste com o seu jeito de falar e confira se ela não inventou nada. Salva e testa com um produto hoje.",
   "hashtags": "#inteligenciaartificial #chatgpt #pequenosnegocios #mei #vendas",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
