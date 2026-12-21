@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-04-ia-cobranca-educada",
+  "eyebrow": "IA que trabalha por você, cobrança",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Cobrar cliente sem climão, com a ajuda da IA.",
+      "sub": "Ela escreve. Você revisa e manda.",
+      "ill": "a11-mao-xicara-cafe"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Conte o caso.",
+      "body": "Diga à IA o que foi vendido, o valor e **há quantos dias venceu**.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Peça o tom.",
+      "body": "Peça uma mensagem curta, gentil e direta, com a chave Pix no final.",
+      "ill": "f81-tile-ondas-resposta-rapida"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Leia antes de mandar.",
+      "body": "Confira valor e nome. Tire o que não soa como você.",
+      "ill": "b19-dona-sentada-no-balcao"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Cobrar com educação **não é falta de educação**. É cuidar do seu negócio."
+    },
+    {
+      "type": "cta",
+      "title": "Salva para a próxima cobrança.",
+      "body": "Na hora que precisar, o pedido está aqui.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

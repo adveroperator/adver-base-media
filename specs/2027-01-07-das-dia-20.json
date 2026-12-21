@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-07-das-dia-20",
+  "eyebrow": "Conta que fecha, DAS do MEI",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "O DAS do MEI vence todo dia 20. Deixe no automático.",
+      "sub": "Atraso gera multa e juros. O débito automático resolve.",
+      "ill": "g84-chip-agendado"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Lembre a data.",
+      "body": "A guia do mês vence no **dia 20 do mês seguinte**. Todo mês.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Ligue o débito automático.",
+      "body": "No Portal do Simples Nacional ou no app do seu banco, cadastre o **débito do DAS**.",
+      "ill": "a06-mao-tocando-botao"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Deixe saldo na conta.",
+      "body": "Débito automático só funciona com dinheiro na conta no dia.",
+      "ill": "d59-resumo-do-dia-de-manha"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "DAS em dia mantém seu CNPJ **sem pendência**."
+    },
+    {
+      "type": "cta",
+      "title": "Manda para um amigo MEI.",
+      "body": "Quem esquece o DAS vai agradecer.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

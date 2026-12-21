@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-01-categoria-principal",
+  "eyebrow": "Ser achado, categoria no Google",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A categoria certa no Google traz o cliente certo.",
+      "sub": "É o campo que mais diz ao Google o que você faz.",
+      "ill": "c40-padaria"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra seu perfil.",
+      "body": "Pesquise o nome do seu negócio no Google e toque em **Editar perfil**.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Escolha a principal.",
+      "body": "Seja específico. Padaria, e não loja de alimentos. **Uma só** é a principal.",
+      "ill": "f73-tile-quatro-circulos"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Some as extras.",
+      "body": "Faz bolo por encomenda também? Adicione como categoria adicional.",
+      "ill": "b24-confeiteira-bolo-do-forno"
+    },
+    {
+      "type": "cta",
+      "title": "Comenta a sua categoria.",
+      "body": "A gente ajuda a escolher a mais certa.",
+      "button": "Comenta aqui",
+      "ill": "b26-duas-pessoas-conversando"
+    }
+  ]
+}

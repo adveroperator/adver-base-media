@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-16-atributos-do-google",
+  "eyebrow": "Ser achado, informações do perfil",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Aceita Pix. Tem entrega. Diga isso no Google.",
+      "sub": "As informações do perfil respondem antes de o cliente perguntar.",
+      "ill": "c41-marmita-e-delivery"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra as informações.",
+      "body": "Em Editar perfil, procure a parte de **mais informações** ou atributos.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Marque o que é verdade.",
+      "body": "Formas de pagamento, entrega, retirada, acessibilidade, wi-fi.",
+      "ill": "f73-tile-quatro-circulos"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Confira a cada mudança.",
+      "body": "Parou de entregar? Tire. Informação velha **gera reclamação**.",
+      "ill": "f79-tile-sino-aviso"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e revisa o seu perfil.",
+      "body": "Cinco minutos e menos pergunta repetida.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

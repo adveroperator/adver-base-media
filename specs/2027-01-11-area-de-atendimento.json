@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-11-area-de-atendimento",
+  "eyebrow": "Ser achado, área de atendimento",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Atende em casa ou vai até o cliente. Avise o Google.",
+      "sub": "A área de atendimento mostra até onde você chega.",
+      "ill": "c48-oficina-mecanica"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra o perfil.",
+      "body": "Em Editar perfil, procure **Área de atendimento**.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Liste bairros ou cidades.",
+      "body": "Coloque só onde você vai de verdade. Muito longe vira cliente bravo.",
+      "ill": "a05-mao-apontando-direita"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Endereço pode ficar escondido.",
+      "body": "Atende em casa e não quer mostrar a rua? Dá para **ocultar o endereço**.",
+      "ill": "d56-chip-com-cadeado"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem atende a domicílio.",
+      "body": "Diarista, eletricista, manicure, personal.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}
