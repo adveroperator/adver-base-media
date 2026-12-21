@@ -5,5 +5,7 @@
   "count": 5,
   "caption": "Cliente que sai de casa e dá com a porta fechada não volta tão cedo. No seu Perfil de Empresa no Google, use o Horário especial para marcar 24, 25, 31 e 1º de janeiro, fechado ou reduzido. O horário normal continua igual no resto do ano. Leva dois minutos. Manda para quem ainda não fez.",
   "hashtags": "#googlemeunegocio #fimdeano #pequenosnegocios #mei #natal",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
