@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "O seu Perfil da Empresa no Google também aceita posts. Pesquise o nome do seu negócio, toque em Adicionar atualização e mostre uma coisa só: o produto do dia, o horário de fim de ano, a novidade da semana. Termine dizendo como pedir. Repita toda semana. Salva e posta a primeira hoje.",
   "hashtags": "#googlemeunegocio #perfildaempresa #mei #pequenosnegocios",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
