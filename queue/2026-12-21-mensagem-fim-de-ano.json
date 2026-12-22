@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "Mensagem de fim de ano igual para todo mundo vai direto para o arquivo. A que o cliente lê até o fim tem o nome dele, lembra de algo que vocês viveram no ano e avisa quando você fecha e volta. Sem imagem pesada e sem desconto empurrado. Salva e manda para os clientes de sempre.",
   "hashtags": "#whatsappbusiness #fimdeano #relacionamento #pequenosnegocios #mei",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
