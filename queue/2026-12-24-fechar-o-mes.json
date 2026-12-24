@@ -5,5 +5,7 @@
   "count": 6,
   "caption": "Três números dizem se dezembro valeu a pena. Quanto entrou: tudo o que os clientes pagaram. Quanto saiu: material, aluguel, taxas e o que você tirou para você. Quanto sobrou: um menos o outro. Anote e compare com janeiro. Salva para fazer no seu ritmo.",
   "hashtags": "#financas #mei #pequenosnegocios #controlefinanceiro",
-  "status": "queued"
+  "status": "queued",
+  "attempts": 1,
+  "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
