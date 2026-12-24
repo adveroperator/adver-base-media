@@ -5,7 +5,7 @@
   "count": 6,
   "caption": "O WhatsApp Business já vem com etiquetas, e pouca gente usa. Segure a conversa e toque no ícone de etiqueta. Use só quatro: novo cliente, pedido feito, falta pagar, pago. No fim do dia, abra falta pagar e mande um lembrete gentil para cada um. Manda para quem vende pelo WhatsApp.",
   "hashtags": "#whatsappbusiness #vendas #mei #pequenosnegocios #empreendedorismo",
-  "status": "queued",
-  "attempts": 2,
+  "status": "failed",
+  "attempts": 3,
   "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
