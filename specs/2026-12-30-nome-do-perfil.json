@@ -1,0 +1,40 @@
+{
+  "slug": "2026-12-30-nome-do-perfil",
+  "eyebrow": "Instagram que vira cliente, nome do perfil",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Coloque o que você faz no nome do perfil.",
+      "sub": "O campo nome entra na busca do Instagram. Use ele a seu favor.",
+      "ill": "c32-manicure"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Nome não é só o @.",
+      "body": "O nome é a linha em negrito acima da bio, e **aparece na busca**.",
+      "ill": "g100-celular-inclinado-com-sombra"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Nome, serviço e bairro.",
+      "body": "Exemplo: Ana Unhas, manicure em Pinheiros. Quem procura **manicure Pinheiros** acha você.",
+      "ill": "a05-mao-apontando-direita"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Troque em um minuto.",
+      "body": "Toque em Editar perfil, depois em Nome. Seu @ continua igual.",
+      "ill": "a06-mao-tocando-botao"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem tem loja no Instagram.",
+      "body": "Uma troca pequena que ajuda o cliente a te achar.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

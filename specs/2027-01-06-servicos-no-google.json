@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-06-servicos-no-google",
+  "eyebrow": "Ser achado, serviços e produtos no Google",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Seu perfil no Google também mostra o que você vende.",
+      "sub": "Serviços e produtos com preço, direto na busca.",
+      "ill": "c39-pet-shop-banho-e-tosa"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Ache o campo.",
+      "body": "No seu perfil, toque em Editar perfil e procure **Produtos** ou **Serviços**.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Cadastre os cinco principais.",
+      "body": "Nome, uma frase de descrição e o preço, ou a partir de.",
+      "ill": "g93-comanda-de-pedido"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Use foto real.",
+      "body": "Do seu produto, no seu balcão. Foto de banco de imagem **não convence**.",
+      "ill": "a07-duas-maos-celular"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e cadastra no fim de semana.",
+      "body": "Cliente que vê preço no Google já liga decidido.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-29-mensagem-de-ausencia",
+  "eyebrow": "WhatsApp que vende, mensagem de ausência",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Vai fechar no Ano Novo. Deixe o WhatsApp avisando.",
+      "sub": "A mensagem de ausência responde sozinha enquanto você descansa.",
+      "ill": "d60-domingo-livre"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Abra as ferramentas.",
+      "body": "No WhatsApp Business, vá em **Ferramentas comerciais** e depois em Mensagem de ausência.",
+      "ill": "a07-duas-maos-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Escolha o horário.",
+      "body": "Marque os dias que vai ficar fechado. Ela só sai **nesse período**.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Escreva três coisas.",
+      "body": "Que está fechado, quando volta e onde ver o cardápio ou a lista de preços.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Cliente que recebe resposta espera. Cliente que fica no vácuo **procura outro**."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e configura hoje.",
+      "body": "Leva cinco minutos e segura o cliente até você voltar.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

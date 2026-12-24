@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-02-datas-que-vendem-2027",
+  "eyebrow": "Conta que fecha, calendário de 2027",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Marque hoje as datas que vão vender em 2027.",
+      "sub": "Quem sabe a data antes compra estoque e posta na hora certa.",
+      "ill": "e66-estrelas-e-luas"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Começo do ano.",
+      "body": "Carnaval em **9 de fevereiro**. Páscoa em 28 de março.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Meio do ano.",
+      "body": "Dia das Mães em **9 de maio**. Namorados em 12 de junho. Dia dos Pais em 8 de agosto.",
+      "ill": "b24-confeiteira-bolo-do-forno"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Fim do ano.",
+      "body": "Dia das Crianças em 12 de outubro. Black Friday em **26 de novembro**.",
+      "ill": "b27-empilhando-caixas-de-pedido"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Comece a postar sobre cada data **três semanas antes**. Não na véspera."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e marca na agenda.",
+      "body": "Seu ano de vendas em um post só.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}
