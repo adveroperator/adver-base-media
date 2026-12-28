@@ -5,7 +5,7 @@
   "count": 5,
   "caption": "Seu telefone tem que ser igual em todo lugar. Abra seu perfil no Google, a bio do Instagram e o perfil do WhatsApp Business. Compare nome, telefone, endereço e horário. Número antigo e horário errado fazem o cliente desistir antes de chegar. Manda para quem mudou de número este ano.",
   "hashtags": "#googlemeunegocio #mei #pequenosnegocios #instagramparanegocios",
-  "status": "queued",
-  "attempts": 2,
+  "status": "failed",
+  "attempts": 3,
   "last_error": "Falta o segredo META_PAGE_TOKEN no repositório (Settings > Secrets and variables > Actions)."
 }
