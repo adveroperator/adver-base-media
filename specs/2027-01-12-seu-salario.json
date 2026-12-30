@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-12-seu-salario",
+  "eyebrow": "Conta que fecha, seu salário",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Pague um salário fixo a você mesmo.",
+      "sub": "Tirar dinheiro do caixa toda hora esconde se o negócio dá lucro.",
+      "ill": "b22-dona-correndo-com-peso"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Escolha um valor.",
+      "body": "Um valor fixo por mês que o negócio **aguenta pagar**. Comece baixo.",
+      "ill": "a13-mao-contando-1-2-3"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Escolha um dia.",
+      "body": "Um dia só no mês. Transfira da conta do negócio para a sua.",
+      "ill": "a12-mao-marcando-agenda"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Pare de pegar do caixa.",
+      "body": "Fora do dia, o dinheiro do negócio fica no negócio.",
+      "ill": "d56-chip-com-cadeado"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Se sobra dinheiro depois do seu salário, **aí sim é lucro**."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e escolhe o seu dia.",
+      "body": "Janeiro é um bom mês para começar.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

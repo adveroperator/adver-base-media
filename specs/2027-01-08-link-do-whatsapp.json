@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-08-link-do-whatsapp",
+  "eyebrow": "WhatsApp que vende, link direto",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Um link que abre seu WhatsApp com a mensagem pronta.",
+      "sub": "O cliente só precisa tocar em enviar.",
+      "ill": "a09-mao-de-luva-celular-vibrando"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Monte o link.",
+      "body": "Escreva wa.me/ e o seu número com 55 e DDD, **sem espaço nem traço**.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Junte a frase.",
+      "body": "Depois do número, acrescente ?text= e a mensagem. Exemplo: Quero fazer um pedido.",
+      "ill": "f75-tile-balao-conversa"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Espalhe o link.",
+      "body": "Na bio, no Google, no cartão e no Status. Todo caminho leva ao **mesmo lugar**.",
+      "ill": "b28-tres-clientes-chegando"
+    },
+    {
+      "type": "cta",
+      "title": "Salva para montar o seu.",
+      "body": "Teste no seu celular antes de divulgar.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

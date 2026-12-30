@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-15-antes-e-depois",
+  "eyebrow": "Instagram que vira cliente, antes e depois",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "O Reels mais fácil do mundo é o antes e depois.",
+      "sub": "Funciona para unha, carro, costura, jardim e bolo.",
+      "ill": "c50-costureira"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Grave o antes.",
+      "body": "Três segundos do jeito que chegou. Mesmo lugar, **mesma luz**.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Grave o depois.",
+      "body": "Mesmo ângulo, mesmo enquadramento. A diferença fala sozinha.",
+      "ill": "b29-dona-comemorando-agenda-cheia"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Escreva o caminho.",
+      "body": "Na legenda: o serviço, o preço ou a partir de, e como marcar.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Seu trabalho é o **melhor anúncio** que você tem."
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem faz serviço.",
+      "body": "Um Reels assim por semana já muda o perfil.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-13-cliente-sumido",
+  "eyebrow": "WhatsApp que vende, cliente que sumiu",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Chame de volta o cliente que sumiu em dezembro.",
+      "sub": "Muita gente não voltou só porque esqueceu.",
+      "ill": "b25-comerciante-abrindo-a-porta"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Ache quem sumiu.",
+      "body": "Role as conversas e anote quem comprou e **não voltou há dois meses**.",
+      "ill": "d54-caderninho-baguncado"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Mande uma por uma.",
+      "body": "Mensagem com o nome da pessoa. Nada de texto igual para todo mundo.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Dê um motivo.",
+      "body": "Uma novidade, um horário livre ou o produto que ela costumava levar.",
+      "ill": "f79-tile-sino-aviso"
+    },
+    {
+      "type": "cta",
+      "title": "Comenta quantos você vai chamar hoje.",
+      "body": "Cinco já valem a tarde.",
+      "button": "Comenta aqui",
+      "ill": "b26-duas-pessoas-conversando"
+    }
+  ]
+}

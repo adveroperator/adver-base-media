@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-17-valor-medio-da-venda",
+  "eyebrow": "Conta que fecha, valor médio da venda",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Saiba quanto cada cliente deixa no seu caixa.",
+      "sub": "É o número que mostra onde dá para crescer sem mais clientes.",
+      "ill": "c47-mercadinho"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Some o mês.",
+      "body": "Tudo o que entrou de venda no mês. Pix, cartão e dinheiro.",
+      "ill": "a13-mao-contando-1-2-3"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Divida pelas vendas.",
+      "body": "Divida pelo número de vendas. Esse é o seu **valor médio**.",
+      "ill": "g93-comanda-de-pedido"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Suba um pouco.",
+      "body": "Ofereça um item que combina: a cobertura, a esmaltação, o acessório.",
+      "ill": "a14-aperto-de-maos"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Mais um pouco **em cada venda** pesa mais que correr atrás de cliente novo."
+    },
+    {
+      "type": "cta",
+      "title": "Comenta o seu valor médio.",
+      "body": "Só se quiser. Fazer a conta já vale.",
+      "button": "Comenta aqui",
+      "ill": "b26-duas-pessoas-conversando"
+    }
+  ]
+}

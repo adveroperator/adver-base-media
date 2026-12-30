@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-14-ia-roteiro-reels",
+  "eyebrow": "IA que trabalha por você, roteiro de Reels",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Peça à IA o roteiro de um Reels de 15 segundos.",
+      "sub": "Você grava. Ela diz o que mostrar em cada parte.",
+      "ill": "c43-acai"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Conte o que vai mostrar.",
+      "body": "O produto ou serviço, para quem é e **o que o cliente sente** depois.",
+      "ill": "a02-polegar-digitando"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Peça em três partes.",
+      "body": "Começo que prende, o meio mostrando o trabalho, o fim com como pedir.",
+      "ill": "f76-tile-escada-passos"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Grave com o celular.",
+      "body": "Luz do dia, celular em pé, sem frescura. Feito vale mais que perfeito.",
+      "ill": "a01-mao-segurando-celular"
+    },
+    {
+      "type": "cta",
+      "title": "Salva e grava um esta semana.",
+      "body": "Depois conta aqui como foi.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

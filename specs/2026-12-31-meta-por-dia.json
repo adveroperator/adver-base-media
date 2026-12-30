@@ -1,0 +1,45 @@
+{
+  "slug": "2026-12-31-meta-por-dia",
+  "eyebrow": "Conta que fecha, meta do ano",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Divida a meta de 2027 em uma conta por dia.",
+      "sub": "Meta grande assusta. Meta do dia você confere toda noite.",
+      "ill": "b29-dona-comemorando-agenda-cheia"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Escolha o número do ano.",
+      "body": "Quanto você quer faturar em 2027. Um número, **sem arredondar para cima**.",
+      "ill": "a13-mao-contando-1-2-3"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Divida pelos meses.",
+      "body": "Depois divida o mês pelos dias que você abre. Esse é o **número do dia**.",
+      "ill": "f80-tile-grade-horario-marcado"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Vire em clientes.",
+      "body": "Divida o número do dia pelo valor médio de cada venda. Agora a meta tem cara.",
+      "ill": "b28-tres-clientes-chegando"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Toda noite, olhe uma coisa só: **bati o número de hoje**."
+    },
+    {
+      "type": "cta",
+      "title": "Salva para fazer a conta amanhã.",
+      "body": "Comece 2027 sabendo quanto precisa vender por dia.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

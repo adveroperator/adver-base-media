@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-05-preco-no-post",
+  "eyebrow": "Instagram que vira cliente, preço no post",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Coloque o preço no post. O cliente agradece.",
+      "sub": "Ter que chamar no direct só para saber o preço faz muita gente desistir.",
+      "ill": "c44-loja-de-roupa"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Preço na legenda.",
+      "body": "Na primeira linha: o produto e **quanto custa**. Ou a partir de.",
+      "ill": "b30-de-costas-olhando-vitrine"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Como pedir logo depois.",
+      "body": "Escreva o caminho: chama no WhatsApp, link na bio, retirada no balcão.",
+      "ill": "a05-mao-apontando-direita"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Direct vira pedido.",
+      "body": "Quem chama já sabe o preço. A conversa começa no **quero**.",
+      "ill": "d58-celular-quieto-dona-trabalhando"
+    },
+    {
+      "type": "cta",
+      "title": "Comenta preço de cara.",
+      "body": "E conta se você já mostra o preço nos seus posts.",
+      "button": "Comenta aqui",
+      "ill": "b26-duas-pessoas-conversando"
+    }
+  ]
+}

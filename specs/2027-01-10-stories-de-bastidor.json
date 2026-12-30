@@ -1,0 +1,45 @@
+{
+  "slug": "2027-01-10-stories-de-bastidor",
+  "eyebrow": "Instagram que vira cliente, stories",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Três stories por dia, tirados do seu próprio trabalho.",
+      "sub": "Sem roteiro e sem dancinha. Só o que você já faz.",
+      "ill": "b24-confeiteira-bolo-do-forno"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Fazendo.",
+      "body": "Um vídeo curto das suas mãos no trabalho. É o que **gera curiosidade**.",
+      "ill": "a10-manicure-maos"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Pronto.",
+      "body": "A foto do resultado, com o preço ou a palavra encomenda.",
+      "ill": "b30-de-costas-olhando-vitrine"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Quem levou.",
+      "body": "O cliente feliz, com autorização, ou a mensagem de agradecimento dele.",
+      "ill": "a14-aperto-de-maos"
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "body": "Quem vê seus stories todo dia **lembra de você** na hora de comprar."
+    },
+    {
+      "type": "cta",
+      "title": "Salva e posta os três hoje.",
+      "body": "Fazendo, pronto e quem levou.",
+      "button": "Salva o post",
+      "ill": "a03-joinha"
+    }
+  ]
+}

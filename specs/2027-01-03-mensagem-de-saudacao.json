@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-03-mensagem-de-saudacao",
+  "eyebrow": "WhatsApp que vende, primeira mensagem",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A primeira resposta pode sair sozinha e já vender.",
+      "sub": "A mensagem de saudação chega para quem fala com você pela primeira vez.",
+      "ill": "b16-dona-atendendo-cliente"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Ligue a saudação.",
+      "body": "Em **Ferramentas comerciais**, toque em Mensagem de saudação e ative.",
+      "ill": "a06-mao-tocando-botao"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Diga oi e quem é.",
+      "body": "Uma linha com o nome do negócio. Sem textão.",
+      "ill": "a04-mao-acenando"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Já mande o caminho.",
+      "body": "O link do catálogo ou da lista de preços, e o horário de atendimento.",
+      "ill": "f75-tile-balao-conversa"
+    },
+    {
+      "type": "cta",
+      "title": "Manda para quem atende no WhatsApp.",
+      "body": "O cliente novo nunca mais fica esperando o primeiro oi.",
+      "button": "Manda para um amigo",
+      "ill": "a08-maos-passando-celular"
+    }
+  ]
+}

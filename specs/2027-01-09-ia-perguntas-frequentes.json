@@ -1,0 +1,40 @@
+{
+  "slug": "2027-01-09-ia-perguntas-frequentes",
+  "eyebrow": "IA que trabalha por você, perguntas frequentes",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "A IA monta as respostas que você mais repete.",
+      "sub": "Você junta as perguntas. Ela deixa tudo pronto para copiar.",
+      "ill": "d52-mesma-pergunta-repetida"
+    },
+    {
+      "type": "item",
+      "num": "01",
+      "title": "Junte as perguntas.",
+      "body": "Olhe as conversas da semana e anote as **dez que mais aparecem**.",
+      "ill": "d54-caderninho-baguncado"
+    },
+    {
+      "type": "item",
+      "num": "02",
+      "title": "Dê as respostas certas.",
+      "body": "Passe à IA preço, prazo, horário e entrega. Ela não sabe nada disso sozinha.",
+      "ill": "a13-mao-contando-1-2-3"
+    },
+    {
+      "type": "item",
+      "num": "03",
+      "title": "Peça respostas curtas.",
+      "body": "Duas linhas cada, no seu jeito de falar. Depois salve como **resposta rápida**.",
+      "ill": "f81-tile-ondas-resposta-rapida"
+    },
+    {
+      "type": "cta",
+      "title": "Comenta a pergunta que você mais ouve.",
+      "body": "A gente responde nos próximos posts.",
+      "button": "Comenta aqui",
+      "ill": "b26-duas-pessoas-conversando"
+    }
+  ]
+}
